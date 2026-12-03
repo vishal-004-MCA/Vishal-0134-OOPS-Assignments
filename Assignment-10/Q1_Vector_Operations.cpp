@@ -1,0 +1,23 @@
+#include <iostream>
+#include <vector>
+using namespace std;
+
+int main() {
+    vector<int> numbers;
+    int value, sum = 0;
+
+    cout << "Enter 5 integers: ";
+    for (int i = 0; i < 5; i++) {
+        cin >> value;
+        numbers.push_back(value);
+    }
+
+    cout << "Vector elements: ";
+    for (int i = 0; i < numbers.size(); i++) {
+        cout << numbers[i] << " ";
+        sum += numbers[i];
+    }
+
+    cout << "\nSum: " << sum << endl;
+    return 0;
+}
